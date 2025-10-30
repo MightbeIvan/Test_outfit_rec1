@@ -1,5 +1,6 @@
 # Outfit Recommender V2
-
+import os 
+os.system('cls')
 
 # Welcomes the user.
 print("Welcome to the Outfit Recommender App!")
@@ -46,7 +47,7 @@ shops = {
 aliases = {
     # WEB DEV
     "programming": "webdev",
-    "web dev": "webdev",
+    "webdev": "webdev",
     "webdevelopment": "webdev",
 
     # HVAC
